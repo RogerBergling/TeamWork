@@ -28,6 +28,7 @@ import {
 import type { AppLogger } from './logger'
 import type { PendingAuthRecord } from './pending-auth'
 import { isUserGestureInput, UserGestureTracker } from './user-gesture'
+import { screenShareOriginAllowed } from './screen-share-policy'
 import type { SessionManager } from './session-manager'
 
 interface ManagedEntry {
@@ -743,6 +744,19 @@ export class ViewManager {
     request: Electron.DisplayMediaRequestHandlerHandlerRequest,
     callback: (streams: Electron.Streams | null) => void
   ): Promise<void> {
+    if (
+      !screenShareOriginAllowed(request.securityOrigin, [
+        this.settings.servers.elementUrl,
+        this.settings.servers.jitsiUrl
+      ])
+    ) {
+      this.logger.warn(
+        `Denied screen-share request from untrusted origin ${request.securityOrigin}`
+      )
+      callback(null)
+      return
+    }
+
     if (this.pendingScreenShare || this.screenPickerOpen) {
       callback(null)
       return

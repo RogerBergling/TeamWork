@@ -31,7 +31,7 @@ You need three things before you start:
 
 ### 1. Download and install
 
-Download the package from [GitHub Releases](https://github.com/RogerBergling/TeamWork/releases). If no release has been published yet, use the files in the [`release/` folder](https://github.com/RogerBergling/TeamWork/tree/main/release).
+Download the package from [GitHub Releases](https://github.com/RogerBergling/TeamWork/releases). The repository intentionally does not track prebuilt packages; release artifacts are built by the tag workflow. If no release exists yet, build from source with `npm ci && npm run dist`.
 
 | Package | Use this if | Install |
 |---|---|---|
@@ -133,9 +133,9 @@ You can skip the extension. Copying a Jitsi link into **Join meeting** works wit
 
 Build metadata is generated at build time and shown in the application status bar, **Settings → Application**, and the **About** dialog. CI uses the workflow run number as the build number; local builds derive it from the UTC timestamp.
 
-The binaries in `release/` were built before the 2026-11-25 `openExternal`
-permission hardening. Rebuild (`npm run dist`) and re-sign them before
-distributing a new release.
+Prebuilt packages are not committed to the repository. The release workflow
+builds them from the tagged source and publishes them under GitHub Releases, so
+a local `release/` directory is only a build output.
 
 Override build metadata when needed:
 

@@ -1,3 +1,5 @@
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
+
 # TeamWork
 
 **Project facts (2026-11-25):** version **0.1.0** · Electron 45 + TypeScript + electron-vite · 136 unit tests, typecheck and extension validation · Apache-2.0.

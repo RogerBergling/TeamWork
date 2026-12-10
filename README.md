@@ -1,6 +1,6 @@
-> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
-
 # TeamWork
+
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
 
 **Project facts (2026-11-25):** version **0.1.0** · Electron 45 + TypeScript + electron-vite · 136 unit tests, typecheck and extension validation · Apache-2.0.
 
@@ -18,6 +18,10 @@ TeamWork is a Linux desktop client that puts **Element (Matrix)** chat and **Jit
 </p>
 
 *Left: settings, configuration and build metadata. Right: joining a Jitsi meeting from an Outlook/email URL. The settings capture shows an earlier build badge; build metadata is generated at build time.*
+
+<img src="docs/teamwork.svg" alt="TeamWork icon" width="96" height="96">
+
+[![blog.bergling.net](https://img.shields.io/badge/blog-blog.bergling.net-21759b?logo=wordpress&logoColor=white)](https://blog.bergling.net)
 
 ---
 

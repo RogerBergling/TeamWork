@@ -12,16 +12,18 @@ TeamWork is a Linux desktop client that puts **Element (Matrix)** chat and **Jit
 **Administrators:** [Enterprise readiness](docs/enterprise-readiness.md) · [Enterprise policy](docs/policy.md) · [Packaging](docs/packaging.md)<br />
 **Developers:** [Build from source](#developer-quick-start) · [Architecture](docs/architecture.md)
 
+<img src="docs/teamwork.svg" alt="TeamWork icon" width="96" height="96">
+
+[![blog.bergling.net](https://img.shields.io/badge/blog-blog.bergling.net-21759b?logo=wordpress&logoColor=white)](https://blog.bergling.net)
+
+## Screenshots
+
 <p align="center">
   <img src="docs/assets/teamwork-settings.png" width="49%" alt="TeamWork settings and build metadata" />
   <img src="docs/assets/teamwork-join-meeting.png" width="49%" alt="Join a Jitsi meeting in TeamWork" />
 </p>
 
 *Left: settings, configuration and build metadata. Right: joining a Jitsi meeting from an Outlook/email URL. The settings capture shows an earlier build badge; build metadata is generated at build time.*
-
-<img src="docs/teamwork.svg" alt="TeamWork icon" width="96" height="96">
-
-[![blog.bergling.net](https://img.shields.io/badge/blog-blog.bergling.net-21759b?logo=wordpress&logoColor=white)](https://blog.bergling.net)
 
 ---
 
